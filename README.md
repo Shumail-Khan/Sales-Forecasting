@@ -1,4 +1,4 @@
-WEEK 1 – Sales Forecasting (Retail Dataset, Time-Series)
+Sales Forecasting (Retail Dataset, Time-Series)
 Goal: Predict next month’s product sales.
 Day-wise Tasks:
 Day 1 – Project Kickoff
